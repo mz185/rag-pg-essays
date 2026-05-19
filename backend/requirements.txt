@@ -1,0 +1,9 @@
+fastapi[standard]
+uvicorn
+openai
+supabase
+anthropic
+beautifulsoup4
+requests
+python-dotenv
+tiktoken
